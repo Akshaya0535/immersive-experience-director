@@ -1,0 +1,4 @@
+interface:
+  display_name: "Immersive Experience Director"
+  short_description: "Brand-led immersive strategy, design, and production"
+  default_prompt: "Use $immersive-experience-director to turn my brand brief into an original, accessible immersive web experience."
